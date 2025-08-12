@@ -1,0 +1,77 @@
+Sayali Unmesh Jadhav  Quality Analyst
+jadhavsayalishaila@gmail.com
++919028169468
+Sayali Jadhav
+Profile
+ISTQB and PSM 1 certified individual with over a decade years of experience in IT industry with
+track record of managing functional Agile projects. Able to manage stakeholder's expectation and
+willing to take full responsibility of delivering project objective.Expertise in Quality Analysis with
+strong understanding of Software Development Life Cycle (SDLC) and Agile methologies.
+Work Experience
+Assistant Consultant
+Tata Consultancy Services ( Client : CommonWealth Bank Australia)
+Key responsibilities:07/2022 – 08/2023
+Pune, India
+•Analyse, derive, firm up and document the functional requirement in 
+collaboration with the PO and business SPOCʼs in confluence.
+•Owning entire QA activities from estimation , 
+requirement gathering , planning , test case preparation , test execution 
+and test cycle closure , along with business demo 
+•Conduct Scrum events (Daily scrum, Sprint planning, sprint review 
+and Retro)
+•Raising change requests / defects in JIRA
+•Creation of test plan and test strategy reports
+•Responsible for internal QA grooming sessions of new requirements
+•Maintain RAID and query log and conduct session with business to 
+highlight risk, propose mitigate plan and resolve queries.
+•Effective tracking of project using JIRA reports and support team to 
+remove impediments during sprint
+•Automation test script creation , execution and maintenance using 
+BDD frammework
+•Creation of test data using postman
+Test Analyst
+Infosys Ltd ( Client : UBS )
+Key Responsibilities :08/2012 – 07/2022
+Pune, India
+•Track requirements during the product development cycle and ensure 
+their transparency towards all relevant stakeholders in form of status 
+reporting
+•Provided suggestions and solutions to improve application feature
+•Created and manage sufficient product documentation and manuals 
+for internal stakeholders over confluence
+•Collaborated with cross-functional scrum teams on iterative 
+deliverables for System, Regression , Regulatory , E2E testing .
+•Tracked, monitored the progress of SDLC and generated reports that 
+helped senior stakeholders in strategizing the project
+•Owing entire QA activities starting from requirement analysis till test 
+cycle closure•Engage with colleagues at all levels with the aim to drive new ideas 
+and derive opportunities to improve QA processes
+•Created automation process and maintained and executed 
+automation script.
+•CICD implementation for scheduled regression suite execution
+Skills
+Leadership
+Collaboration and teamplayer
+Analytical skills
+Automation
+SQL
+PostmanAdaptability
+Ability to work under pressure
+Agile
+Java
+API testing
+Jenkins
+Certificates
+Professional Scrum 
+Master 1
+Infosys SDET certifiedISTQB certified
+Infosys DevOps 
+CertifiedUdemy-Business Analysis 
+Fundamentals(ECBA,CCBA,CBAP)
+Onsite experience
+Worked on client side for 8 months in UK-London and 3 years in India -Pune office
+Awards
+Infosys INSTA award from Infosys Ltd for delivering outstanding performance in handling 
+critical release
+Education
+Bachelor of Computer science( Pune University) 2009 – 2012

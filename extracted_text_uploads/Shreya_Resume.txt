@@ -1,0 +1,49 @@
+Shreya Anand
+♂phone+91-8174048201 /envel⌢peshreyaanandisme.4900@gmail.com /linkedinlinkedin.com/in/shreya-anand-853016215/
+Summary
+Experienced Backend developer with 2.5+ years of expertise in Java, Spring Boot, MySQL, Postgress, Spring JPA and
+Spring MVC . Proﬁcient in designing and implementing RESTful APIs. Collaborative team player with a focus on improving
+user experiences and resolving bugs. Eﬀective communicator and problem solver committed to project success.
+Experience
+Betterplace Gurugram, Haryana
+Software Development Engineer-1 Jun 2024 – Present
+Betterplace Money |Java, Spring Boot, Hibernate, Spring Security, Postgres
+•Implemented a seamless user onboarding ﬂow in a Spring Boot-based loan application, using Spring MVC , and
+Hibernate for secure, eﬃcient data handling. Enabled guided loan application with real-time validation and scalable
+back-end.
+•Built a document generation service in Java using iText, Spring Boot, and Hibernate to populate customer details
+while ensuring tamper-proof, non-editable documents with Adobe Reader compatibility.
+•Developed RESTful APIs for seamless CRM integration, enhancing system reliability and user data sync.
+•Developed the lender onboarding ﬂow using Spring Boot , allowing seamless integration of new lending partners.
+EWA (Earned Wage Access) |Java, Spring Boot, Spring Batch, Postgres
+•Developed the EWA platform from scratch using Spring Boot for eligibility checks, salary-based limits, and KYC
+integration, while automating DPD calculation, Late fee assessment, and Warning letter generation with Spring
+Batch , improving user engagement by 25% and reducing manual eﬀort by 30%.
+Comms Platform |Kafka, Spring Boot
+•Developed a Kafka-based communication platform from scratch to enable multichannel messaging (SMS,
+WhatsApp, Email), removing reliance on third-party providers, improving system scalability, and signiﬁcantly
+reducing messaging costs by 20%.
+Innostax Software Labs Gurugram, Haryana
+Software Developer Engineer-1 Jun 2022 – Jan 2024
+TravelStart |Java, Spring boot, MySql
+•Designed and implemented a RESTful API controllers in Spring Boot , streamlining the creation of endpoints for
+booking operations, including functionalities for creating, updating, and canceling bookings.
+•Developed a BookingService in Spring Boot, utilizing Spring Data JPA for seamless interaction with the MySQL
+database, to encapsulate business logic and seamlessly interact with the underlying data layer throughout booking
+operations.
+•Contributed to code reliability by crafting JUnit test cases, ensuring the robustness and quality of the implemented
+solutions insuring 50% code coverage.
+Innostax website |Wordpress, PHP
+•Worked on creating few subsection of the pages using tech stack WordPress, PHP, HTML, CSS, Bootstrap and
+implemented functionalities, such as sending emails using SMTP client service.
+•Optimized SEO for the website, resulting in a 60% increase in backlinks and organic traﬃc and regularly assessed
+theSEMrush score
+Skills
+Languages : Java, SQL, Postgress
+Technologies : Spring Boot, MySql, Postgress
+Familiar : Spring MVC, Spring Batch, Spring Data JPA, Hibernate, Kafka, OOPS, RDBMS, Problem solving, RESTfull APIs,
+Microservices, GitHub, Adobe Acrobat, Debugging, Testing, Software Development Life Cycle (SDLC), Data Structure and
+Algorithms, SCRUM Methodologies
+Education
+DEEN DAYAL UPADHAYAY GORAKHPUR UNIVERSITY Gorakhpur, UP
+B.Sc. in Computer Applications 2018 - 2021
